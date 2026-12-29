@@ -1,0 +1,8 @@
+let userName,income,expense;
+userName="Puja";
+income=20000;
+expense=3000;
+console.log("Personal budget tracker")
+console.log(userName);
+console.log(income);
+console.log(expense);
