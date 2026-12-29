@@ -1,0 +1,9 @@
+let firstName,lastName,fullName;
+firstName=prompt("Enter your First Name:");
+lastName=prompt("Enter your last Name:");
+fullName=firstName + lastName;
+console.log("My name is : " + fullName);
+let len=fullName.length;
+console.log("Length:"+len);
+console.log(fullName.toUpperCase());
+console.log("2nd position index:" + fullName.charAt(2));
