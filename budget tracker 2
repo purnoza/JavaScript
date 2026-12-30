@@ -1,0 +1,24 @@
+const userName="Puja";
+let income,rent,groceries,transport,entertainment;
+income=5000;
+rent=600;
+groceries=600;
+transport=400;
+entertainment=300;
+//calculate the expense
+let totalExpense=rent+groceries+transport+entertainment;
+//tax deduction
+let tax=income*0.10;
+//Net income after the tax
+let netIncome=income-tax;
+//calculate remaining balance
+let balance=netIncome-totalExpense;
+//saving 20% of remaining balance
+let saving=balance*0.20;
+
+console.log("Personal Budget Tracker ");
+console.log("Total Income:" +income +"$");
+console.log("Total expense: $" +totalExpense);
+console.log("Net income after tax: $" +netIncome);
+console.log("Remaining balance $"+balance);
+console.log("Saving: $"+saving);
